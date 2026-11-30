@@ -194,7 +194,7 @@ importers:
         version: 2.16.1(@grafana/faro-web-sdk@2.15.0)(@grafana/faro-web-tracing@2.15.0)(zod@4.6.7)
       '@a-novel-kit/nodelib-i18n':
         specifier: 2.16.1
-        version: 2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        version: 2.16.1(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@a-novel-kit/nodelib-server':
         specifier: 2.16.1
         version: 2.16.1(@opentelemetry/api@1.10.0)(@opentelemetry/context-async-hooks@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/core@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation-undici@0.35.1(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace@3.1.1(@opentelemetry/api@1.10.0))
@@ -206,7 +206,7 @@ importers:
         version: 0.3.0
       '@a-novel-kit/uikit':
         specifier: 0.29.1
-        version: 0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        version: 0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@a-novel-kit/uikit-fonts':
         specifier: 0.29.1
         version: 0.29.1
@@ -229,8 +229,8 @@ importers:
         specifier: 2.15.0
         version: 2.15.0
       '@lucide/svelte':
-        specifier: 1.81.0
-        version: 1.81.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        specifier: 1.82.0
+        version: 1.82.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@opentelemetry/api':
         specifier: 1.10.0
         version: 1.10.0
@@ -256,15 +256,15 @@ importers:
         specifier: 3.1.1
         version: 3.1.1(@opentelemetry/api@1.10.0)
       i18next:
-        specifier: 27.2.9
-        version: 27.2.9(typescript@6.0.3)
+        specifier: 27.2.10
+        version: 27.2.10(typescript@6.0.3)
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@a-novel-kit/nodelib-config':
         specifier: 2.16.1
-        version: 2.16.1(105cc8cf15a573ca132076901b4e6e54)
+        version: 2.16.1(7da0d1be9d06772c4e9cbc569417b6ed)
       '@a-novel-kit/nodelib-test':
         specifier: 2.16.1
         version: 2.16.1(@a-novel-kit/nodelib-browser@2.16.1(@grafana/faro-web-sdk@2.15.0)(@grafana/faro-web-tracing@2.15.0)(zod@4.6.7))(jsdom@31.0.1)(playwright@1.65.1)
@@ -323,8 +323,8 @@ importers:
         specifier: 10.15.0
         version: 10.15.0(jiti@2.7.0)
       eslint-config-prettier:
-        specifier: 10.1.8
-        version: 10.1.8(eslint@10.15.0(jiti@2.7.0))
+        specifier: 10.1.9
+        version: 10.1.9(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-storybook:
         specifier: 10.6.9
         version: 10.6.9(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
@@ -338,11 +338,11 @@ importers:
         specifier: 17.14.0
         version: 17.14.0
       i18next-cli:
-        specifier: 1.95.3
-        version: 1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
+        specifier: 1.95.4
+        version: 1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
       i18next-cli-plugin-svelte:
         specifier: 2.5.0
-        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       jsdom:
         specifier: 31.0.1
         version: 31.0.1
@@ -950,8 +950,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/svelte@1.81.0':
-    resolution: {integrity: sha512-q8rljlyKNiZP6oYt4gQkUQQ1K3QsKHS/uCv7TjaRgxW8cY+S9i0+VW32DiH5RTDQgnlZBaZf2qklL1Dj/0J/qw==}
+  '@lucide/svelte@1.82.0':
+    resolution: {integrity: sha512-IpYZspXMi5EsdxQyad9hSg90FZOCQyQhfIyHUWFZJei8OY0uS82rnBDpIo76765lEaMa3rtjAtv/+If8tlpXaQ==}
     peerDependencies:
       svelte: ^5
 
@@ -2160,8 +2160,8 @@ packages:
     resolution: {integrity: sha512-/veY75JbMK4j1yjvuUxuVsiS/hr/4iHs9FTT6cgTexxdE0Ly/glccBAkloH/DofkjRbZU3bnoj38mOmhkZ0lHw==}
     engines: {node: '>=12'}
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2358,8 +2358,8 @@ packages:
       i18next-cli: ^1.51.6
       svelte: ^5.53.11
 
-  i18next-cli@1.95.3:
-    resolution: {integrity: sha512-9FhYOxmSOGnOpn6U5vJAnzcNPRRsvfGSe2uaTgVv15PLahYElSEoymvalkTqnH3K0O0VouTjAaC7ZFxZIRmgcw==}
+  i18next-cli@1.95.4:
+    resolution: {integrity: sha512-sfv4OSoMIKZrj4V/d/g7jOkRlytcjI0QKR454cN0NIur3mU+KPhCPwsw+1jmK6e82ZtLzM78UCJilHYp2aU75w==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2367,8 +2367,8 @@ packages:
     resolution: {integrity: sha512-1SwWSlbgpMx/AyWYJvPrg2ns1CzXsaM0olmqfDSm2fIzwbChdkxeaiAXw0xhdNPuo/v8nuwxVTLfpf8NxrdlNw==}
     hasBin: true
 
-  i18next@27.2.2:
-    resolution: {integrity: sha512-1/AJgz/bpE/YL6tqekQlZAzDhkmrUBbgU8+Xon/Lwv6c5WdYuyFZ9mb86OVfR2C2XujUDT7Rz23Ydaq4l981lA==}
+  i18next@27.2.10:
+    resolution: {integrity: sha512-v2hQPOZ4yvfhK5CNyXevVjneTX85rDxgTKSV96tftmp89yrF1MEFIDV0i6jYKEnzR3lnWDe62HktDFy6624/UQ==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -2376,8 +2376,8 @@ packages:
       typescript:
         optional: true
 
-  i18next@27.2.9:
-    resolution: {integrity: sha512-GOWWofCGYPSPEzUKJnRLJSoHrSUDa/NzYWqAOJJDZUaM7faLPd9VABlbHDZ+jv8uadu/fq1wsHFfZP6+0tFPkg==}
+  i18next@27.2.2:
+    resolution: {integrity: sha512-1/AJgz/bpE/YL6tqekQlZAzDhkmrUBbgU8+Xon/Lwv6c5WdYuyFZ9mb86OVfR2C2XujUDT7Rz23Ydaq4l981lA==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -3451,7 +3451,7 @@ snapshots:
       '@grafana/faro-web-tracing': 2.15.0
       zod: 4.6.7
 
-  '@a-novel-kit/nodelib-config@2.16.1(105cc8cf15a573ca132076901b4e6e54)':
+  '@a-novel-kit/nodelib-config@2.16.1(7da0d1be9d06772c4e9cbc569417b6ed)':
     dependencies:
       '@eslint/compat': 2.1.1(eslint@10.15.0(jiti@2.7.0))
       '@eslint/config-helpers': 0.7.0
@@ -3464,13 +3464,13 @@ snapshots:
       '@types/node': 26.6.11
       '@vitest/browser-playwright': 5.1.2(playwright@1.65.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       eslint: 10.15.0(jiti@2.7.0)
-      eslint-config-prettier: 10.1.8(eslint@10.15.0(jiti@2.7.0))
+      eslint-config-prettier: 10.1.9(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-storybook: 10.6.9(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-svelte: 3.24.1(eslint@10.15.0(jiti@2.7.0))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       estree-walker: 3.0.3
       globals: 17.14.0
-      i18next-cli: 1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
-      i18next-cli-plugin-svelte: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+      i18next-cli: 1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
+      i18next-cli-plugin-svelte: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       playwright: 1.65.1
       prettier: 3.10.1
       prettier-plugin-css-order: 2.2.0(postcss@8.5.34)(prettier@3.10.1)
@@ -3484,9 +3484,9 @@ snapshots:
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.0.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       yaml: 2.9.1
 
-  '@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      i18next: 27.2.9(typescript@6.0.3)
+      i18next: 27.2.10(typescript@6.0.3)
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
   '@a-novel-kit/nodelib-server@2.16.1(@opentelemetry/api@1.10.0)(@opentelemetry/context-async-hooks@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/core@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation-undici@0.35.1(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation@0.301.2(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.1.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace@3.1.1(@opentelemetry/api@1.10.0))':
@@ -3533,13 +3533,13 @@ snapshots:
 
   '@a-novel-kit/uikit-tokens@0.29.1': {}
 
-  '@a-novel-kit/uikit@0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@a-novel-kit/uikit@0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@a-novel-kit/nodelib-i18n': 2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+      '@a-novel-kit/nodelib-i18n': 2.16.1(i18next@27.2.10(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@a-novel-kit/uikit-fonts': 0.29.1
       '@a-novel-kit/uikit-tokens': 0.29.1
-      '@lucide/svelte': 1.81.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
-      i18next: 27.2.9(typescript@6.0.3)
+      '@lucide/svelte': 1.82.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+      i18next: 27.2.10(typescript@6.0.3)
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
   '@a-novel/service-authentication-rest@2.29.0(@a-novel-kit/nodelib-browser@2.16.1(@grafana/faro-web-sdk@2.15.0)(@grafana/faro-web-tracing@2.15.0)(zod@4.6.7))(zod@4.6.7)':
@@ -3916,7 +3916,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/svelte@1.81.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@lucide/svelte@1.82.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
@@ -5013,7 +5013,7 @@ snapshots:
 
   escape-string-regexp@5.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.15.0(jiti@2.7.0)):
+  eslint-config-prettier@10.1.9(eslint@10.15.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)
 
@@ -5225,14 +5225,14 @@ snapshots:
 
   html-parse-stringify@4.0.1: {}
 
-  i18next-cli-plugin-svelte@2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)):
+  i18next-cli-plugin-svelte@2.5.0(estree-walker@3.0.3)(i18next-cli@1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)):
     dependencies:
       estree-walker: 3.0.3
-      i18next-cli: 1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
+      i18next-cli: 1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3)
       recast: 0.23.21
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
-  i18next-cli@1.95.3(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3):
+  i18next-cli@1.95.4(@types/node@26.6.11)(react@19.3.1)(typescript@6.0.3):
     dependencies:
       '@croct/json5-parser': 0.2.2
       '@formatjs/icu-messageformat-parser': 3.5.23
@@ -5272,11 +5272,11 @@ snapshots:
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  i18next@27.2.2(typescript@6.0.3):
+  i18next@27.2.10(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
-  i18next@27.2.9(typescript@6.0.3):
+  i18next@27.2.2(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
