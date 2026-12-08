@@ -1,8 +1,13 @@
 # Contributing to platform-template
 
-This document is about working on a platform's code, copy and tests. Read the
-[project overview](./README.md) first. The [developer guide](https://a-novel-kit.github.io/stack/)
-sets up the workspace and its shared commands.
+The template is the fork target of every new A-Novel platform. It is a working skeleton: a
+navigation shell with its account controls around an empty home page. People sign in on the
+account platform, and the template's server completes each sign-in with the authentication
+service, as every client platform does.
+
+The [README](./README.md) covers forking and deploying the template, and the
+[developer guide](https://a-novel-kit.github.io/stack/) sets up the workspace and its shared
+commands.
 
 Every platform shares one architecture: where code goes, how a screen is built, the server and
 session rules, copy and translations, and the test suites. Read
