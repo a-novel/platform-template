@@ -3,13 +3,14 @@
 A scaffold for new A-Novel platforms: fork it, rename it, and build your own screens in its shell.
 
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/agorastoryverse)](https://twitter.com/agorastoryverse)
-[![Discord](https://img.shields.io/discord/1315240114691248138?logo=discord)](https://discord.gg/rp4Qr8cA)
+[![Fluxer](https://img.shields.io/badge/Fluxer-Agora-blue?logo=fluxer)](https://fluxer.gg/zrf7UIAg)
 
 <hr />
 
 ![GitHub repo file or directory count](https://img.shields.io/github/directory-file-count/a-novel/platform-template)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/a-novel/platform-template)
 [![License: RPL-1.5](https://img.shields.io/badge/license-RPL--1.5-blue)](LICENSE)
+
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/a-novel/platform-template/main.yaml)
 [![codecov](https://codecov.io/gh/a-novel/platform-template/graph/badge.svg)](https://codecov.io/gh/a-novel/platform-template)
 
@@ -31,17 +32,18 @@ placeholder below. This command lists every `template` occurrence:
 git grep -n -i template -- . ':!pnpm-lock.yaml'
 ```
 
-| What              | Where                                                               | Why it changes                                                                         |
-| ----------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Session cookies   | `src/lib/server/auth/session.ts`                                    | Platforms share one origin behind the gateway, so each names its cookies after itself. |
-| Client ID         | `src/routes/auth/sign-in.server.ts`                                 | Infra registers each platform with the authentication service under its own name.      |
-| Product name      | `src/lib/i18n/locales/*/common.yaml`                                | `pageTitles.brand`, `shell.brand` and `shell.navigation` name the product users see.   |
-| Test placeholders | `builds/compose.e2e.yaml`, the tests, `.github/workflows/main.yaml` | Test accounts, project names and report names follow the platform name.                |
-| Product logo      | `src/routes/+layout.svelte`, `src/routes/(app)/screen.svelte`       | The favicon, banner and icon show the Agora logo until the product has its own.        |
+| What              | Where                                                               | Why it changes                                                                       |
+| ----------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Session cookies   | `src/lib/server/auth/session.ts`                                    | Each platform names its cookies after itself. A later rename signs everyone out.     |
+| Client ID         | `src/routes/auth/sign-in.server.ts`                                 | Infra registers each platform with the authentication service under its own name.    |
+| Product name      | `src/lib/i18n/locales/*/common.yaml`                                | `pageTitles.brand`, `shell.brand` and `shell.navigation` name the product users see. |
+| Test placeholders | `builds/compose.e2e.yaml`, the tests, `.github/workflows/main.yaml` | Test accounts, project names and report names follow the platform name.              |
+| Product logo      | `src/routes/+layout.svelte`, `src/routes/(app)/screen.svelte`       | The favicon, banner and icon show the Agora logo until the product has its own.      |
 
 **3. Add your screens.** The home page under `src/routes/(app)/(home)/` is empty. Build your first
-screen beside it, in the shape of the shell in `src/routes/(app)`. A route that needs an account calls
-`requireAuthorization` (`src/lib/server/auth/authorization.ts`) in each of its loads and actions, and wraps its screen in uikit's `ProtectedPage`. Sign-in, invitations and the account page stay on the account platform.
+screen beside it, in the shape of the shell in `src/routes/(app)`. A route that needs an account
+follows [Protected pages](./CONTRIBUTING.md#protected-pages). Sign-in, invitations and the account
+page stay on the account platform.
 
 **4. Keep the foundations.** The foundations every platform shares stay as they are, along with the
 container, CI and the test setup. The [contribution guide](./CONTRIBUTING.md#where-code-goes) names
@@ -56,21 +58,9 @@ a-novel test --type=pnpm -y
 a-novel build -y
 ```
 
-Then delete this section and describe the new platform in this README.
-
-## What it does
-
-A platform is one of the A-Novel browser applications. Its SvelteKit server renders the pages and
-is the only caller of the platform services. Session tokens stay in server-set cookies and never
-reach browser code.
-
-This one is a working skeleton: a navigation shell with its account controls, backed by the
-authentication service. The template ships as one container image. The
-[published Storybook](https://a-novel.github.io/platform-template/) shows every screen state.
-
-People sign in on the account platform, which serves every account form. The platform is an OAuth 2.0
-client of it: the authorization code grant with PKCE, which the platform's server completes with the
-authentication service.
+Then delete this section, and replace the line under the title with the new platform's purpose. In
+[CONTRIBUTING.md](./CONTRIBUTING.md), open with what the new platform owns and whom it serves, and
+rewrite every other passage that describes the template.
 
 ## Deploying
 
